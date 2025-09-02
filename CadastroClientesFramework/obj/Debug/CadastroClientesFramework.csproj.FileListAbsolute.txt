@@ -1,0 +1,7 @@
+E:\2° Ano\DS\3° Bimestre\CadastroClientesFramework\bin\Debug\CadastroClientesFramework.exe.config
+E:\2° Ano\DS\3° Bimestre\CadastroClientesFramework\bin\Debug\CadastroClientesFramework.exe
+E:\2° Ano\DS\3° Bimestre\CadastroClientesFramework\bin\Debug\CadastroClientesFramework.pdb
+E:\2° Ano\DS\3° Bimestre\CadastroClientesFramework\obj\Debug\CadastroClientesFramework.csproj.AssemblyReference.cache
+E:\2° Ano\DS\3° Bimestre\CadastroClientesFramework\obj\Debug\CadastroClientesFramework.csproj.CoreCompileInputs.cache
+E:\2° Ano\DS\3° Bimestre\CadastroClientesFramework\obj\Debug\CadastroClientesFramework.exe
+E:\2° Ano\DS\3° Bimestre\CadastroClientesFramework\obj\Debug\CadastroClientesFramework.pdb
